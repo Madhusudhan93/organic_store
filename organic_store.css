@@ -1,0 +1,30 @@
+*{
+    font-family: sans-serif;
+}
+.navbar{
+    background-color: rgb(157, 157, 232);
+}
+.nav-item .nav-link{
+    font-weight: 400;
+    color: whitesmoke;
+}
+#home{
+    background-image: url(https://media.istockphoto.com/id/1175287705/photo/fruit-and-vegetables-in-a-basket.jpg?s=612x612&w=0&k=20&c=QwqK7EDdje6guePNhWg_bbcX1ozWDeqlE5p_TbaCbfA=);
+    height: 70vh;
+    background-size: cover;
+    background-position: center;
+}
+.organic{
+    color: white;
+    text-shadow: 2px 3px 5px black;
+    font-size: 50px;
+}
+.d-block{
+    width: 100%;
+    aspect-ratio: 3/2;
+}
+.fruits{
+    width:80%;
+    aspect-ratio: 3/3;
+    margin-left: 10%;
+}
