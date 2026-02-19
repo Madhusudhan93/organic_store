@@ -28,3 +28,15 @@
     aspect-ratio: 3/3;
     margin-left: 10%;
 }
+.input-group .input-group-text{
+    background-color: rgb(157, 157, 232);
+    border:none;
+}
+#footer{
+    background-color:orange;
+}
+.fa-brands{
+    color:rgb(157, 157, 232);
+    font-size: 20px;
+    margin-right:10px;
+}
